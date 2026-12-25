@@ -1,5 +1,3 @@
-# LiveLegends — Decisions Lab
-
 **Project:** Fans guess who will win gaming competitions. They earn points when they guess correctly.
 
 **Data:** streamer name, email, game, entry fee, viewers, prediction, and result.
